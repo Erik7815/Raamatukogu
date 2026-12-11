@@ -21,6 +21,42 @@ namespace Libraytest
 
             Assert.NotNull(result);
             Assert.Equal(true, result.IsAvailable);
+
+        }
+        [Fact]
+        public async Task Should_GetBooksByYear_WhenYearIs2020()
+        {
+            BookDto dtoA = new()
+            {
+                Title = "A",
+                Author = "Autor A",
+                PublishedYear = 2020
+            };
+
+            BookDto dtoB = new()
+            {
+                Title = "B",
+                Author = "Autor B",
+                PublishedYear = 2019
+            };
+
+            BookDto dtoC = new()
+            {
+                Title = "C",
+                Author = "Autor C",
+                PublishedYear = 2020
+            };
+
+            var result1 = await Svc<IBookServices>().Create(dtoA);
+            var result2 = await Svc<IBookServices>().Create(dtoB);
+            var result3 = await Svc<IBookServices>().Create(dtoC);
+
+            
+
+            Assert.Equal(2020, result1.PublishedYear);
+            Assert.Equal(2020, result2.PublishedYear);
+            Assert.Equal(2020, result3.PublishedYear);
+            
         }
         [Fact]
         public async Task Should_GetBookByTitle()
