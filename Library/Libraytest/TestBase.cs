@@ -4,7 +4,6 @@ using Library.Data;
 using Libraytest.Macros;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.Extensions.Hosting;
 using Libraytest.Mock;
 
