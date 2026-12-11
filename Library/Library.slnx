@@ -3,4 +3,5 @@
   <Project Path="Library.Core/Library.Core.csproj" />
   <Project Path="Library.Data/Library.Data.csproj" />
   <Project Path="Library/Library.csproj" />
+  <Project Path="Libraytest/Libraytest.csproj" Id="755672b2-40df-4584-8c81-019106ba4d14" />
 </Solution>
